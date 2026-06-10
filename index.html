@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmos Explore | Journey Beyond Earth</title>
+    <meta name="description" content="Journey through humanity's greatest adventures beyond Earth and discover the mysteries of the cosmos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Twinkling Stars Background -->
+    <div id="stars-container"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">COSMOS EXPLORE</span>
+                <span class="logo-dot"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#missions">Missions</a></li>
+                <li><a href="#timeline">Timeline</a></li>
+                <li><a href="#discover">Discover</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="parallax-bg" id="parallax-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">EXPLORE THE<br><span class="highlight">UNIVERSE</span></h1>
+            <p class="hero-subtitle">Journey through humanity's greatest adventures beyond Earth and discover the mysteries of the cosmos.</p>
+            <div class="hero-buttons">
+                <a href="#discover" class="btn btn-primary">Explore the Universe</a>
+                <a href="#missions" class="btn btn-secondary">Watch Missions</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to Discover</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+        <div class="astronaut-illustration"></div>
+    </header>
+
+    <!-- Recent Missions Section -->
+    <section id="missions" class="missions-section">
+        <div class="section-container">
+            <h2 class="section-title">Recent Space Missions</h2>
+            <div class="missions-grid">
+                <!-- Artemis -->
+                <div class="mission-card slide-up">
+                    <div class="card-image">
+                        <img src="assets/artemis_1781001598488.png" alt="Artemis Program">
+                        <div class="launch-year">Ongoing</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Artemis Program</h3>
+                        <p class="agency">NASA</p>
+                        <p class="desc">Returning humans to the Moon and establishing the first long-term presence on the lunar surface.</p>
+                        <a href="https://www.nasa.gov/specials/artemis/" target="_blank" class="btn-text">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Perseverance -->
+                <div class="mission-card slide-up" style="transition-delay: 100ms;">
+                    <div class="card-image">
+                        <img src="assets/perseverance_1781001672867.png" alt="Mars Perseverance">
+                        <div class="launch-year">2020</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Mars Perseverance</h3>
+                        <p class="agency">NASA</p>
+                        <p class="desc">Searching for signs of ancient microbial life and collecting rock samples on the red planet.</p>
+                        <a href="https://mars.nasa.gov/mars2020/" target="_blank" class="btn-text">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- James Webb -->
+                <div class="mission-card slide-up" style="transition-delay: 200ms;">
+                    <div class="card-image">
+                        <img src="assets/webb_1781001705114.png" alt="James Webb Space Telescope">
+                        <div class="launch-year">2021</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>James Webb Telescope</h3>
+                        <p class="agency">NASA, ESA, CSA</p>
+                        <p class="desc">The largest optical telescope in space, revealing the hidden universe and early galaxies.</p>
+                        <a href="https://webb.nasa.gov/" target="_blank" class="btn-text">Learn More &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Chandrayaan-3 -->
+                <div class="mission-card slide-up" style="transition-delay: 300ms;">
+                    <div class="card-image">
+                        <img src="assets/chandrayaan_1781001721811.png" alt="Chandrayaan-3">
+                        <div class="launch-year">2023</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Chandrayaan-3</h3>
+                        <p class="agency">ISRO</p>
+                        <p class="desc">A historic mission that successfully landed a rover near the lunar south pole for exploration.</p>
+                        <a href="https://www.isro.gov.in/Chandrayaan3.html" target="_blank" class="btn-text">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline-section">
+        <div class="section-container">
+            <h2 class="section-title">Milestones of Human Exploration</h2>
+            <div class="timeline">
+                <div class="timeline-item left slide-up">
+                    <div class="timeline-content">
+                        <span class="date">1957</span>
+                        <h3>Sputnik 1</h3>
+                        <p>The Soviet Union launches the first artificial satellite into Earth orbit.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right slide-up">
+                    <div class="timeline-content">
+                        <span class="date">1969</span>
+                        <h3>Apollo 11</h3>
+                        <p>Commander Neil Armstrong and lunar module pilot Buzz Aldrin land on the Moon.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left slide-up">
+                    <div class="timeline-content">
+                        <span class="date">1998</span>
+                        <h3>ISS Construction</h3>
+                        <p>The first module of the International Space Station, Zarya, is launched.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right slide-up">
+                    <div class="timeline-content">
+                        <span class="date">2021</span>
+                        <h3>James Webb Launches</h3>
+                        <p>The revolutionary telescope launches to look deeper into the universe's past.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left slide-up">
+                    <div class="timeline-content">
+                        <span class="date">2023</span>
+                        <h3>Chandrayaan-3</h3>
+                        <p>India becomes the first nation to land near the lunar south pole.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discover Section -->
+    <section id="discover" class="discover-section">
+        <div class="section-container">
+            <h2 class="section-title">Did You Know?</h2>
+            <div class="flip-cards-container">
+                <div class="flip-card slide-up">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="icon">🪐</div>
+                            <h3>Venus Days</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>One day on Venus is longer than its year. It takes 243 Earth days to rotate once, but only 225 Earth days to orbit the Sun.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card slide-up" style="transition-delay: 100ms;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="icon">⭐</div>
+                            <h3>Neutron Stars</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Neutron stars can spin hundreds of times per second. They are the collapsed cores of massive supergiant stars.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card slide-up" style="transition-delay: 200ms;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="icon">✨</div>
+                            <h3>Countless Stars</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>There are more stars in the universe than grains of sand on all the beaches on Earth combined.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card slide-up" style="transition-delay: 300ms;">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <div class="icon">🌪️</div>
+                            <h3>Jupiter's Storm</h3>
+                        </div>
+                        <div class="flip-card-back">
+                            <p>Jupiter's Great Red Spot is a giant storm that has been raging for centuries and is larger than Earth itself.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="section-container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="100">0</h3>
+                    <span>+</span>
+                    <p>Space Missions</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="8">0</h3>
+                    <p>Solar Planets</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="6000">0</h3>
+                    <span>+</span>
+                    <p>Confirmed Exoplanets</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="400">0</h3>
+                    <span>+</span>
+                    <p>Humans in Space</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote-section">
+        <div class="section-container">
+            <blockquote class="slide-up">
+                "That's one small step for man, one giant leap for mankind."
+                <cite>&mdash; Neil Armstrong</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-text">COSMOS EXPLORE</span>
+                    <span class="logo-dot"></span>
+                </div>
+                <p>Inspiring curiosity and exploration of the vast universe. Join us on our journey to the stars.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#missions">Missions</a></li>
+                    <li><a href="#timeline">Timeline</a></li>
+                    <li><a href="#discover">Discover</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://twitter.com/NASA" target="_blank" aria-label="Twitter">X</a>
+                    <a href="https://www.instagram.com/nasa/" target="_blank" aria-label="Instagram">IG</a>
+                    <a href="https://www.youtube.com/NASA" target="_blank" aria-label="YouTube">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cosmos Explore. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
